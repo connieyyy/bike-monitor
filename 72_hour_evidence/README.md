@@ -19,7 +19,7 @@ The run window started Friday, Nov 20, 2026 at 7:20:39 p.m. Pacific and ended Mo
 | Sun, Nov 22 | 2:07:00 a.m. → 2:07:07 a.m. | 7.00s | Cause unknown. |
 | Sun, Nov 22 | 5:09:06 p.m. → 5:17:37 p.m. | 8m 30.82s | The laptop lost power. The ESP32 uptime counter also reset. |
 | Sun, Nov 22 | 10:29:15 p.m. → 11:17:07 p.m. | 47m 52.62s | The laptop and ESP32 moved to a different Wi-Fi network. Telemetry resumed after the board rejoined Wi-Fi following provisioning. |
-| Mon, Nov 23 | 10:44:59 a.m. → 10:53:21 a.m. | 8m 21.71s | The setup returned to the original home Wi-Fi. The ESP32 uptime counter reset. The exact reset action is unknown. |
+| Mon, Nov 23 | 10:44:59 a.m. → 10:53:21 a.m. | 8m 21.71s | The setup returned to the original home Wi-Fi. The ESP32 uptime counter reset. |
 | Mon, Nov 23 | 3:33:51 p.m. → 3:35:06 p.m. | 1m 15.24s | The laptop lost power. Delayed samples arrived in a burst on recovery. |
 | Mon, Nov 23 | 4:52:52 p.m. → 4:53:03 p.m. | 11.71s | Cause unknown. |
 | Mon, Nov 23 | 4:53:04 p.m. → 4:53:11 p.m. | 7.69s | Cause unknown. |
