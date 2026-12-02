@@ -7,11 +7,9 @@ The run window started Friday, Nov 20, 2026 at 7:20:39 p.m. Pacific and ended Mo
 | Measure | Result |
 | --- | ---: |
 | Elapsed test window | 72 hours |
-| Nominal heartbeat count at one message every two seconds | 129,600 |
-| Telemetry messages Node-RED recorded during the window | 126,790 |
-| Estimated ESP32 uptime from counters across five boots | 70h 56m 7s |
-| Time between samples across the five receive gaps of 10 seconds or more | 1h 6m 12s |
-| Estimated telemetry coverage using that 10-second gap threshold | 70h 53m 47s (98.47%) |
+| Estimated ESP32 uptime | 70h 56m 7s |
+| Time between samples | 1h 6m 12s |
+| Estimated telemetry coverage | 70h 53m 47s (98.47%) |
 
 ## Interruptions and delayed samples
 
