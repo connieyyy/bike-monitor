@@ -1,6 +1,6 @@
 # BikeBeacon T04 72-hour run
 
-The run window started Friday, Nov 20, 2026 at 7:20:39 p.m. Pacific and ended Monday, Nov 23 at 7:20:39 p.m. Pacific. BikeBeacon sent telemetry from the ESP32 over Wi-Fi to EMQX, and Node-RED recorded it on my laptop. The log covers the full test window and includes interruptions and recoveries.
+The run window started Friday, Nov 20, 2026 at 7:20:39 p.m. Pacific and ended Monday, Nov 23 at 7:20:39 p.m. Pacific. BikeBeacon sent telemetry from the ESP32 over Wi-Fi to EMQX, and Node-RED recorded it.
 
 ## Results
 
